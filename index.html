@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Tools — Everyday tools that run on your phone</title>
+<meta name="description" content="Eight free everyday tools: image compressor, QR code maker, JSON formatter, password generator and more. Everything runs locally in your browser. No uploads, no watermark.">
+<link rel="icon" href="data:image/png;base64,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OAEmC1+Al2sfAABt+eIXn5r/h1y8dPGtb3vDW9/2hpv/p3/55w/94rV3zP9PADBN+h0AAE757Gc+X/sQAFiRAADgBh/9yCdm/iRQAFomAAC4wdNPP/PRj3yy9lEAsJbBA2D4D3EDrOHRD/5D7UMAqGnsDTl4AOwW/gFwgLP81V/+zf889XTtowBYUfIOjA4AALb68peffdc73137KABYhQAAYIu/e/TxP3v/X9c+CgCWJwAA2O733vXHf/LuP/cTgQAGIwAA2O769et/9Pvvv/Zzv/7xj3269rEAsBi/CRigXe99+JH3PvxI3WP40L898dNv/vkfvf/1P/GWB374R77vtttvm/OnPf30M//+4f9Y6tgAmODClbvurX0Mazn35zclf/obYIJbb73lta+793uvfs93ffer77nn7pe/4mV33vmSW2+99eLFC1//+vXr17/+3HPPP/fcc1/72v89+5WvfuUrzz7zpf996qkv/fcXn/r8f/7XZz/zuY999FOf+uRnPVMENOLB+x/b/Q88/Oh9ZY6ksNwAsP4BAMLtboBRA8BnAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgybACc+2uAAQBgh1H35LABsJtfAwwAQOYmDA0AAADIJAAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAglyufQAAEz3xvhdqHwLprj50qfYhABxMAADdsPhpzanvST0AdEEAAK2z++nF8feqEgBaJgCARtn99EsJAC0TAEBzTH+GcfTNLAOApggAoCGmP0OSAUBTBADQBNOf4ckAoBECAKjM9CeKDACq84vAgJqsfzL5zgcqcgcAqMMAIpxbAUAt7gAAFVj/cMRrAShPAAClWTxwklcEUJhHgIByDB3YyuNAQEnuAACFWP+wm9cIUIYAAEqwbGAfXilAAQIAWJ1NA/vzegHWJgCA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">
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+:root{--bg:#17102b;--card:#241a45;--card2:#2d2060;--text:#f4f1ff;--muted:#b9aede;--accent:#f5b942;--accent2:#7c5cff;--ok:#3ddc97;--err:#ff7a90;--radius:16px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(180deg,#1d1238,#120b26);color:var(--text);min-height:100vh}
+header{position:sticky;top:0;background:rgba(23,16,43,.92);backdrop-filter:blur(8px);padding:12px 16px;display:flex;align-items:center;gap:10px;z-index:10;border-bottom:1px solid #352a63}
+header img{width:36px;height:36px;border-radius:9px}
+header .brand{font-weight:700;font-size:18px;flex:1}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:11px 16px;background:var(--accent2);color:#fff;font-weight:600}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.gold{background:var(--accent);color:#2a1c00}
+button.ghost{background:transparent;border:1px solid #4a3a85;color:var(--text)}
+main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
+.hero h1{font-size:30px;line-height:1.2;margin:14px 0 8px}
+.hero p{color:var(--muted);line-height:1.55;margin:0 0 14px}
+.pill{display:inline-block;background:#2d2060;color:var(--accent);border:1px solid #4a3a85;padding:4px 10px;border-radius:999px;font-size:13px;margin:0 6px 8px 0}
+#piBar{background:var(--card);border:1px solid #3a2c70;border-radius:var(--radius);padding:14px;margin:16px 0}
+#piStatus{color:var(--muted);font-size:14px;line-height:1.5;margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:18px}
+.tool{background:var(--card);border:1px solid #3a2c70;border-radius:var(--radius);padding:16px;text-align:left;color:var(--text)}
+.tool .ic{font-size:26px;display:block;margin-bottom:8px}
+.tool b{display:block;font-size:16px;margin-bottom:4px}
+.tool span{color:var(--muted);font-size:13px;line-height:1.4;display:block}
+.tool:hover{border-color:var(--accent)}
+section.panel{background:var(--card);border:1px solid #3a2c70;border-radius:var(--radius);padding:18px;margin-top:18px}
+section.panel h2{margin:0 0 6px;font-size:22px}
+section.panel .desc{color:var(--muted);margin:0 0 14px;line-height:1.5}
+label{display:block;font-size:14px;color:var(--muted);margin:12px 0 6px}
+input,textarea,select{width:100%;background:#17102b;color:var(--text);border:1px solid #4a3a85;border-radius:12px;padding:12px;font:inherit}
+textarea{min-height:130px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.out{background:#120b26;border:1px solid #352a63;border-radius:12px;padding:14px;margin-top:14px;white-space:pre-wrap;word-break:break-word;line-height:1.55;font-size:15px}
+.out:empty{display:none}
+.ok{color:var(--ok)}.err{color:var(--err)}.muted{color:var(--muted)}
+img.preview{max-width:100%;border-radius:12px;margin-top:12px}
+#qrBox{background:#fff;padding:16px;border-radius:12px;display:inline-block;margin-top:14px}
+#qrBox:empty{display:none}
+footer{color:var(--muted);text-align:center;padding:24px 16px 40px;font-size:14px;line-height:1.7}
+footer a{color:var(--accent)}
+.hidden{display:none!important}
+.pro-tag{background:var(--accent);color:#2a1c00;font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;vertical-align:middle}
+</style>
+</head>
+<body>
+<header>
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAAAAAQACAIAAADwf7zUAAAkRUlEQVR4nO3dS6ht90HH8X0fedFYo5bephgLrSKS4C0VH9WBGDCD0lZbLcaZKVwFByKKIh04UKh24ETUViMtpQpR0EGJD4JEB6IgpRiIg9I3LbVFakxjm9YkvQ5OOTn33H322Xs9/q/f5zNtcrPu6dl7/b5rrX3OhSt33bsBAAAyXKx9AAAAQDkCAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIcrn2AUB91974ZO1DAKCchx+9r/YhQE0Xrtx1b+1jgNWZ+ADsSR4wPAHAaGx9ABanChiJAKBv5j4AVUgC+iUA6IzFD0CD9AAdEQB0wOgHoCNigMYJABpl9AMwADFAgwQADTH6ARiYGKARAoD67H4AoigB6hIAVGP3AxBOCVCFAKC0Nnf/I48/UPsQACjhwfsfq30IWygBShIAFFJ995v4AJyreh4oAQoQAKyryu639QFYUJUqUAKsRwCwipK739wHoLCSSaAEWJwAYGEFpr/FD0BTCvSADGBBAoBlrL37jX4AurB2DCgB5hMAzLXe9Df6AejaejEgA5hDADDdStPf7gdgMCuVgAxgGgHAwdbY/UY/ACHWiAElwEEEAAdYfPrb/QDEWrwEZAB7EgDsZdnpb/cDwLFlS0AGcC4BwDkWnP52PwDssGAJyAB2EACcyfQHgPJkAGsTAGyx1PS3+wFgsqVKQAZwigDgtEXWv+kPAItYJAM0ACcJAF40f/rb/QCwkvklIAM4IgDYbEx/AOiEDGA+AZDO9AeA7sgA5hAA0easf7sfAKqbUwIaIJYACGX6A8AwZAAHEQBxTH8AGJIMYE8CIMvk9W/6A0AXJmeABsghAFK48A8AIdwKYDcBEMGFfwBI41YAZxEAgzP9ASCZDOBmAmBk09a/6Q8Ag5mWARpgVAJgTKY/AHCKDODIxdoHwPKsfwDgZtPO9XN+jghtcgdgNBNepaY/AESZcCvAfYCRCIBxuPAPAOzJ40DJBMAgXPgHAA7lVkAmATCCQ9e/6Q8AHDs0AzRA7wRA31z4BwDmcysgigDomAv/AMCC3AoI4ceA9sr6BwCWdeha8BNCO+UOQH889gMArMfjQMMTAJ1x4R8AKMDjQAPzCFBPrH8AoAyPAw1MAHTD+gcAStIAo/IIUB8OekWZ/gDAgg56HMizQO1zB6AD1j8AUNFB68J9gPYJgNZZ/wBAdRpgJB4BapfpDwC0xuNAA3AHoFHWPwDQILcCBiAAWmT9AwDN0gC9EwDNsf4BgMZpgK4JgLZY/wBAFzRAv3wIuCH7vzZMfwCgEft/LNhnghvhDkArrH8AoEf7LxP3ARohAJpg/QMA/dIAfREA9Vn/AEDvNEBHBEBl1j8AMAYN0AsBUJP1DwCMRAN0QQBUY/0DAOPRAO0TAHVY/wDAqDRA4wRABdY/ADA2DdAyAdAu6x8A6Jcl0ywBUNqemes1AwD0bs894yZAYQKgKOsfAIiiARokAMqx/gGAQBqgNQKgEOsfAIilAZoiAEqw/gGAcBqgHQJgddY/AMBGAzRDAKzL+gcAOKYBWiAA6rP+AYAclk91AmBF4hUAYBo7aj0CYC0e/gEA2MqDQHUJgFVY/wAAO2iAigRANdY/AJDMFqpFACxvn1T1HQ8AsM8ichNgcQJgYdY/AMD+NEB5AmBJvjsBANZgZS1IAJTm8j8AwEnWUWECYDEe/gEAmMaDQCUJgGVY/wAAc2iAYgTAAnwvAgCUYXfNJwAKcfkfAGA3e6kMATCXh38AAJbiQaACBMAs1j8AwLI0wNoEAAAABBEA07n8DwCwBjcBViUAJrL+AQDWowHWIwDWYv0DAMxhTa1EAEwhNwEAWmCVTSAADubhHwCAMjwItAYBsDzrHwBgKZbV4gTAYSQmAEBrLLSDCICFiVQAgGXZV8sSAAcQlwAAbbLT9icA9uWzvwAAtfg08IIEwGKsfwCA9dhaSxEAexGUAADts9n2IQCWIUkBANZmcS1CAJzv3JT0vQgAUMa5u8tNgHMJAAAACCIAzuHyPwBAU9wEmEkA7OK7BwCgR1bcDgJgFpf/AQDKs8HmEABnEo4AAP2y5c5yufYBdEx6AjP964c/eMcdt9c+itI+/rFP/9SbrtU+CqB7jzz+wIP3P1b7KLrkDsB2khEAoHcW3VYCYCKX/wEA6rLHphEAW/jRnwAAXfAjQScQAAAAEEQAnObyPwBAR9wEOJQAAACAIALgBi7/AwB0x02AgwgAAAAIIgAO4PI/AECb7LT9CYAXuTcEADAqS++YAAAAgCAC4Bt8/BcAoGs+Cryny7UPACDX61/35t3/wNuvPfhLv/L2yX/+e/7wA+/5gw8c+m/99u/82pt+8scn/0d/41ff+fd/+0+T/3UA1uYOwGbj8j8AwBDcBNiHAAAAgCAC4Hwu/wMA9MJyO5cAcCcIACCI7ScAAAAgSHoA+PgvAMBgfBR4t/QAAACAKAJgF5f/AQB6ZMXtEB0A4Xd/AABiJe/A6AAAAIA0AuBM7hwBAPTLljtLbgAk3/cBACB2DeYGwG6SEQCgdxbdVgIAAACChAZA7B0fAACOZW7C0ADYzd0iAIAx2HU3EwAAABAkMQAy7/UAAHCzwGWYGAC7uU8EADAS6+4UAQAAAEHiAiDwLg8AADuk7cO4ANjNHSIAgPHYeCcJAAAACJIVAGn3dwAA2EfUSswKAAAACCcAXuThMACAUVl6xwQAAAAECQqAqEe7AAA4SM5WDAqA3dwVAgAYm713RAAAAEAQAQAAAEFSAiDnoS6Aui5eSjmzAOMJWYzepjcbD4QBLOeWW26pfQgAZ7L6NgIAgGXdccfttQ8BgF0EAABLeulL76x9CADsEhEAIY9zAbTgW7/trtqHADBdwm6MCIDdPAoGsKC7X3ml9iEA7GL7CQAAbnD9+vU5//prvvNVSx0JAGsQAADc4PkXXpjzr3/7PXe//MrLljoYABYnAAC4wfPPPT/zT3jzW9JvrwO0bPwASPgkB8CCnn32qzP/hGu/8LM/8EOvXeJYACoYfj2OHwC7+RQIwClfevqZmX/Cbbff9p4//d3f/K1f/v4fvHrXt3zzxYsXLly4cMstl+/8ppe84u6X3/Mdr1zkOAEmC1+Al2sfAABt+eIXn5r/h1y8dPGtb3vDW9/2hpv/p3/55w/94rV3zP9PADBN+h0AAE757Gc+X/sQAFiRAADgBh/9yCdm/iRQAFomAAC4wdNPP/PRj3yy9lEAsJbBA2D4D3EDrOHRD/5D7UMAqGnsDTl4AOwW/gFwgLP81V/+zf889XTtowBYUfIOjA4AALb68peffdc73137KABYhQAAYIu/e/TxP3v/X9c+CgCWJwAA2O733vXHf/LuP/cTgQAGIwAA2O769et/9Pvvv/Zzv/7xj3269rEAsBi/CRigXe99+JH3PvxI3WP40L898dNv/vkfvf/1P/GWB374R77vtttvm/OnPf30M//+4f9Y6tgAmODClbvurX0Mazn35zclf/obYIJbb73lta+793uvfs93ffer77nn7pe/4mV33vmSW2+99eLFC1//+vXr17/+3HPPP/fcc1/72v89+5WvfuUrzz7zpf996qkv/fcXn/r8f/7XZz/zuY999FOf+uRnPVMENOLB+x/b/Q88/Oh9ZY6ksNwAsP4BAMLtboBRA8BnAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgybACc+2uAAQBgh1H35LABsJtfAwwAQOYmDA0AAADIJAAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAglyufQAAEz3xvhdqHwLprj50qfYhABxMAADdsPhpzanvST0AdEEAAK2z++nF8feqEgBaJgCARtn99EsJAC0TAEBzTH+GcfTNLAOApggAoCGmP0OSAUBTBADQBNOf4ckAoBECAKjM9CeKDACq84vAgJqsfzL5zgcqcgcAqMMAIpxbAUAt7gAAFVj/cMRrAShPAAClWTxwklcEUJhHgIByDB3YyuNAQEnuAACFWP+wm9cIUIYAAEqwbGAfXilAAQIAWJ1NA/vzegHWJgCAdVkzcCivGmBVAgBYkR0D03jtAOsRAAAAEEQAAGtxCRPm8AoCViIAgFXYLjCf1xGwBgEALM9qgaV4NQGLEwAAABBEAAALc8ESluU1BSxLAABLslRgDV5ZwIIEAAAABBEAwGJcpIT1eH0BSxEAAAAQRAAAy3B5EtbmVQYsQgAAAEAQAQAswIVJKMNrDZhPAAAAQBABAMzlkiSU5BUHzCQAAAAgiAAAAIAgAgCYxdMIUJ7XHTCHAAAAgCACAAAAgggAYDrPIUAtXn3AZAIAAACCCAAAAAgiAAAAIIgAAACAIAIAmMhnEKEur0FgGgEAAABBBAAAAAS5XPsAAJZx9aFLtQ+B8XnqBhiAOwDACKx/yvCdBgxAAADds8koyfcb0DsBAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABDkcu0DgEY98b4Xah8C+/J/FrF885/r6kOXah8CNEcAwGbjJAowqJvf3iUBCAByGf0AgU6++YsBMgkA4tj9ABw5PiMoAaIIAIKY/gBsdXSCkAGEEACMz+4HYB9uCBBCADAy0x+ACdwQYGwCgDGZ/gDMJAMYlV8ExoCsfwCW4pzCeNwBYCjepgFYnFsBDMYdAMZh/QOwHmcZhuEOACPwpgxAAW4FMAZ3AOie9Q9ASc479E4A0DfvwgCU5+xD1zwCRK+8+QJQkceB6Jc7AHTJ+gegBc5H9EgA0B/vtgC0w1mJ7ggAOuN9FoDWODfRFwFAT7zDAtAmZyg6IgDohvdWAFrmPEUvBAB98K4KQPucreiCAKAD3k8B6IVzFu0TAAAAEEQA0DqXUgDoizMXjRMANM17KAA9cv6iZQKAdnn3BKBfzmI0SwAAAEAQAUCjXDgBoHfOZbRJANAi75gAjMEZjQYJAAAACCIAaI6LJQCMxHmN1ggA2uJdEoDxOLvRFAEAAABBBAANcYEEgFE5x9EOAQAAAEEEAK1waQSAsTnT0QgBAAAAQQQAAAAEEQA0wV1RABI439ECAQAAAEEEAPW5HAJADmc9qhMAAAAQRAAAAEAQAUBl7oQCkMa5j7oEAAAABBEAAAAQRAAAAEAQAUBNHoIEIJMzIBUJAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAqMYPQAAgmfMgtQgAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACCIAAAAgCACAAAAgggAAAAIIgAAACDI5doHQK5Pf/xztQ8BAOq6p/YBkMgdAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIJcrn0AAOzyY++4VPsQpvjHd75Q+xAA2E4AADSn09F/0sm/ghgAaIoAAGjIANP/Zkd/KRkA0AgBANCEIaf/STIAoBE+BAxQ3/Dr/1jO3xSgWe4AANQUOIjdCgCoyx0AgGoC1/+x5L87QF0CAKAOC9hXAKAKAQBQge17xNcBoDwBAFCa1XuSrwZAYQIAAACCCACAolzwvpmvCUBJAgCgHEv3LL4yAMUIAAAACCIAAApxkXs3Xx+AMgQAAAAEEQAAJbi8vQ9fJYACBAAAAAQRAAAAEEQAAABAEAEAsDqPtu/P1wpgbQIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIMjl2gdArle95pW1DwGK+ULtA+iJNweAVbkDAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAAAAEEQAAABBEAAAAQBABAAAAQQQAwOo+8RdXah9CN3ytANYmAAAAIIgAAACAIAIAAACCCACAEjzavg9fJYACBAAAAAQRAACFuLy9m68PQBkCAAAAgggAgHJc5D6LrwxAMQIAoChL92a+JgAlCQAAAAgiAABKc8H7JF8NgMIEAEAFVu8RXweA8gQAQB22r68AQBUCAKCa5AWc/HcHqOty7QMAiHa0g1/9M1+ofSDlmP4AdbkDAFBfzibO+ZsCNMsdAIAmDH8rwPQHaIQAAGjIkBlg+gM0RQAANOfkYu40Box+gGYJAICmWdIALMuHgAEAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAAAAIIgAAACAIAIAAACCCAAAAAgiAKjm6kOXah8CAFTjPEgtAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAGryAxAAyOQMSEUCAAAAgggAAAAIIgAAACCIAKAyD0ECkMa5j7oEAAAABBEAAAAQRABQnzuhAORw1qM6AQAAAEEEAE1wOQSABM53tEAAAABAEAEAAABBQgPgwfsfq30InOauKABjc6ZrUOYmHDYAHn70vtqHAABAx0bdk8MGAD1yaQSAUTnH0Q4BAAAAQQQAbXGBBIDxOLvRFAFAc7xLAjAS5zVaIwAAACCIAKBFLpYAMAZnNBokAGiUd0wAeudcRpsEAAAABMkNgMxf/NYXF04A6JezWPti1+DIATDqL2+L4t0TgB45fw1g4CU5cgAwBu+hAPTFmYvGCQAAAAgiAOiASykA9MI5i/YJAPrg/RSA9jlb0QUBQDe8qwLQMucpehEdALE/+6lf3lsBaJMzVHeSd+DgATDwz2+K5R0WgNY4N41n7A05eAAwJO+zALTDWYnuCAC65N0WgBY4H9Gjy7UPACY6es994n0v1D4QABKZ/vTLHQD65v0XgPKcfehaegAkfwB8GN6FASjJeWcA4Qtw/AAY+0PcHLn60CVvxwCszekmxPDrcfwAIIc3ZQDW4yzDMHwImKH4ZDAAizP9GYw7AAzIOzUAS3FOYTwCIP1TIKPymCYAMzmVjMr2iwiA4T/JwVm8dwMwgdNHsoTd6DMAjO/4TdxnAwDYwegnhAAgiI8IA7CV6U8UAbDZbDYP3v/YI48/UPsoKMQNAQCO2P2BfABgkxMADz9637U3Pln7KGjLyfd9MQAQwuhnh4QPAGxyAgB2u/l8IAkABmDuw80EAGznnAEADCnix4DuwwNhAABjs/eOBAVAyENdAABMkLMVgwIAAAAQAC9yVwgAYFSW3jEBAAAAQbICIOfRLgAA9he1ErMCAAAAwgmAG3g4DABgPDbeSXEBEHV/BwCAc6Xtw7gAAACAZALgNHeIAABGYt2dkhgAaXd5AAA4S+AyTAwAAACIJQC2cJ8IAGAMdt3NQgMg8F4PAACnZG7C0AAAAIBMAmA7d4sAAHpn0W2VGwCZd3wAADgSuwZzA+BckhEAoF+23FkEAAAABIkOgNj7PgAA4ZJ3YHQAnMudIwCAHllxOwgAAAAIkh4A5979kY8AAH05d78lP/+zEQAAABBFAKQnIABAFNtPAJzPU0AAAL2w3M4lAAAAIIgA2Gx8FBgAYAg+/rsPAQAAAEEEwDe4CQAA0DWX//ckAAAAIIgAeJEoBAAYlaV3TAAcwFNAAABtstP2JwAAACCIALiBjwIDAHTHx38PIgAAACCIADjNTQAAgI64/H8oAQAAAEEEwBZuAgAAdMHl/wkEwEQaAACgLntsGgGwnVgEAOidRbeVAJhOdAIA1GKJTSYAziQZAQD6ZcudRQDMIj0BAMqzweYQALsIRwCAHllxOwiAc/iRoAAATfGjP2cSAAAAEEQAnM9NAACARrj8P58AWIYGAABYm8W1CAGwFykJANA+m20fAmAxkhQAYD221lIEwL72CUrflwAAa9hnZbn8vycBcADfVQAAbbLT9icAFuYmAADAsuyrZQmAw4hLAIDWWGgHEQDLE6kAAEuxrBYnAA7m08AAAGX47O8aBMAUvs8AAFpglU0gANbiJgAAwBzW1EoEwEQeBAIAWI+Hf9YjAKbTAAAAa7D+VyUAAAAgiACYxU0AAIBlufy/NgEwlwYAAFiK9V+AAChEAwAA7GYvlSEAFiBDAQDKsLvmEwDL8CAQAMAcHv4pRgAsRgMAAExj/ZckAErTAAAAJ1lHhQmAJQlTAIA1WFkLEgAL8yAQAMD+PPxTngBYngYAANiH9V+FAKhGAwAAyWyhWgTAKvZMVd/3AECmPVeQy/9rEABr0QAAAFtZ/3UJgBX5rgUAmMaOWo8AqM9NAAAgh+VTnQBYlweBAACOefinBQJgdRoAAGBj/TdDAJSgAQCAcNZ/OwRAIRoAAIhl/TdFAJSjAQCAQNZ/awRAURoAAIhi/TdIAJSmAQCAENZ/mwRAuzQAANAvS6ZZAqCC/TPXKwcA6NH+G8bl//IEQB0aAAAYlfXfOAFQjQYAAMZj/bdPANSkAQCAkVj/XRAAlWkAAGAM1n8vBEB9GgAA6J313xEB0AQNAAD0y/rviwBohQYAAHpk/XfnwpW77q19DLzo2huf3P8ffuTxB9Y7EgCA3Q66KGn9t8MdgLYc9NpwKwAAqMX675cAaI4GAAAaZ/13TQC0SAMAAM2y/nsnABqlAQCABln/A/Ah4Nb5WDAA0ALTfxjuALTOrQAAoDrrfyQCoAMaAACoyPofjEeAunHQs0AbjwMBALMdemHR+u+COwDdOPQV5VYAADCH9T8qAdATDQAAlGH9D8wjQP059FmgjceBAIC9TbiAaP33RQD0ykcCAIDFufCfwCNAvfI4EACwLOs/hDsAffM4EAAwn8d+ogiAEXgcCACYzIX/NAJgEG4FAACHcuE/kwAYx4QG2MgAAIg07cOB1v8YBMBo3AoAAHZz4T+cABiQWwEAwFYu/LPxY0CHNO1V6ueEAsDYrH+OuAMwMrcCAICN6c+NBMDgpjXARgYAwBAm3+G3/gcmACLIAABIY/pzFgGQYnIDbGQAAHRlzuf6rP8EAiCLWwEAMDYX/jmXAIjjVgAADMmFf/YkAELJAAAYhunPQQRANBkAAF0z/ZlAAKSb0wBHlAAAFDb/13da/8kEAJuNDACATpj+zCcAeJEMAIBmmf4sRQBw2vwM2CgBAFjI/N2/Mf25kQBgi0UaYCMDAGCGRab/xvrnJgKAMy2VARslAAB7W2r3b0x/ziAAOIcMAIAyTH/KEADsZcEM2CgBADhhwd2/Mf3ZgwDgAMtmwEYJABBs2d2/Mf3ZmwDgYItnwEYJABBj8d2/Mf05kABgujVKYCMGABjOGqN/Y/czlQBgrpUyYKMEAOjcSrt/Y/ozjwBgGetlwBExAEAX1hv9R0x/5hMALGztEtiIAQAas/bo39j9LEoAsIoCGXBMDwBQWIHFf8z0Z3ECgHWVLIFjkgCABZWc+8fsftYjACikSgmcpAoAOFeVrX+S3U8BAoDSqpfAVvIAIET1ib+V3U9JAoBq2iwBACjG7qcKAUB9SgCAKHY/dQkAGqIEABiY3U8jBACNEgMADMDop0ECgA6IAQA6YvTTOAFAZ8QAAA0y+umIAKBvegCAKix++iUAGI0kAGBx5j4jEQBEUAUA7MnWZ3gCAOQBQBYTn3ACAAAAglysfQAAAEA5AgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIIIAAAACCIAAAAgiAAAAIAgAgAAAIL8P47GE58OWde5AAAAAElFTkSuQmCC" alt="Pocket Tools logo">
+  <div class="brand">Pocket Tools</div>
+  <button id="loginBtn" class="gold" type="button">Sign in with Pi</button>
+</header>
+<main>
+  <div class="hero">
+    <h1>Everyday tools, right in your pocket.</h1>
+    <p>Compress a photo before sending it, make a QR code, clean up JSON, generate a strong password. Eight handy tools that run entirely on your device. Your files never leave your phone.</p>
+    <span class="pill">Free</span><span class="pill">No uploads</span><span class="pill">No watermark</span><span class="pill">Works offline after load</span>
+  </div>
+
+  <div id="piBar">
+    <b>Pi sign-in &amp; Pro unlock</b>
+    <p id="piStatus">Checking for Pi Browser…</p>
+    <div class="row">
+      <button id="tipBtn" class="gold" type="button" disabled>Unlock Pro batch mode · 0.1 Pi</button>
+    </div>
+    <p class="muted" style="font-size:13px;margin:10px 0 0">Pro unlocks batch image processing (many photos at once). Every single-file tool stays free forever. Sandbox/test mode is controlled by the <code>PI_SANDBOX</code> flag in the source; test payments use Test-Pi and cost nothing real.</p>
+  </div>
+
+  <div class="grid" id="toolGrid"></div>
+  <div id="panels"></div>
+</main>
+<footer>
+  Pocket Tools runs 100% locally in your browser. Files are never uploaded.<br>
+  <a href="privacy.html">Privacy Policy</a>
+</footer>
+
+<script>
+"use strict";
+/* ============ Pi SDK integration (official: developers.minepi.com) ============
+   SDK: https://sdk.minepi.com/pi-sdk.js  -> window.Pi
+   Pi.init({version:"2.0", sandbox:true|false})
+   Pi.authenticate(['username','payments'], onIncompletePaymentFound)
+   Pi.createPayment({amount,memo,metadata},{onReadyForServerApproval,
+     onReadyForServerCompletion,onCancel,onError})
+   Payments REQUIRE a backend that approves/completes via the Platform API
+   with the Server API Key. See server.js in this project. The key must
+   never be put in this file.
+   Set PI_SANDBOX=false only for the production Mainnet build. */
+const PI_SANDBOX = false; // production Mainnet build, deployed 2027-01-01 for Pi Next Hackathon
+const API_BASE = ""; // same origin; server.js serves /api/*
+let piUser = null, piAccessToken = null, proUnlocked = localStorage.getItem("pt_pro")==="1";
+const $ = s => document.querySelector(s);
+const piStatus = $("#piStatus"), loginBtn = $("#loginBtn"), tipBtn = $("#tipBtn");
+
+function setPro(on){
+  proUnlocked = on;
+  if(on) localStorage.setItem("pt_pro","1");
+  tipBtn.textContent = on ? "Pro unlocked ✓ Batch mode is on" : "Unlock Pro batch mode · 0.1 Pi";
+  tipBtn.disabled = on || !piUser;
+  document.querySelectorAll(".pro-only").forEach(el=>el.classList.toggle("hidden",!on));
+  document.querySelectorAll(".pro-locked-note").forEach(el=>el.classList.toggle("hidden",on));
+}
+async function onIncompletePaymentFound(payment){
+  // A previous payment was interrupted; ask our backend to complete it.
+  try{
+    await fetch(API_BASE+"/api/payments/complete",{method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({paymentId:payment.identifier,txid:payment.transaction&&payment.transaction.txid})});
+  }catch(e){/* backend offline: payment stays pending, Pi will retry */}
+}
+async function initPi(){
+  if(!window.Pi){
+    piStatus.innerHTML = "Pi SDK not loaded. Open this app inside <b>Pi Browser</b> to sign in and unlock Pro. All tools below still work right here.";
+    loginBtn.disabled = true; setPro(proUnlocked); return;
+  }
+  try{
+    await Pi.init({version:"2.0", sandbox:PI_SANDBOX});
+    piStatus.textContent = "Pi SDK ready"+(PI_SANDBOX?" (sandbox / Test-Pi mode)":"")+". Sign in to unlock Pro batch mode.";
+  }catch(e){
+    piStatus.textContent = "Pi SDK could not start here. Open this app inside Pi Browser to sign in. All tools below still work.";
+    loginBtn.disabled = true;
+  }
+  setPro(proUnlocked);
+}
+loginBtn.onclick = async () => {
+  if(!window.Pi) return;
+  loginBtn.disabled = true; piStatus.textContent = "Waiting for Pi sign-in…";
+  try{
+    const auth = await Pi.authenticate(["username","payments"], onIncompletePaymentFound);
+    piUser = auth.user; piAccessToken = auth.accessToken;
+    loginBtn.textContent = "Hi, "+auth.user.username;
+    piStatus.innerHTML = "Signed in as <b>"+escapeHtml(auth.user.username)+"</b>. You can now unlock Pro with Pi.";
+    // Verify identity server-side (frontend user object is display-only).
+    try{
+      const r = await fetch(API_BASE+"/api/verify",{method:"POST",headers:{Authorization:"Bearer "+piAccessToken}});
+      if(r.ok) piStatus.innerHTML += " Identity verified by server.";
+    }catch(e){/* static hosting without backend: sign-in still shown, payments need server.js */}
+  }catch(e){
+    piStatus.textContent = "Sign-in was cancelled or is unavailable outside Pi Browser. Tools still work.";
+    loginBtn.disabled = false;
+  }
+  setPro(proUnlocked);
+};
+tipBtn.onclick = () => {
+  if(!window.Pi || !piUser) return;
+  tipBtn.disabled = true; piStatus.textContent = "Opening Pi payment…";
+  Pi.createPayment(
+    {amount:0.1, memo:"Pocket Tools Pro unlock (batch mode)", metadata:{feature:"pro_batch"}},
+    {
+      onReadyForServerApproval: async (paymentId) => {
+        const r = await fetch(API_BASE+"/api/payments/approve",{method:"POST",
+          headers:{"Content-Type":"application/json",Authorization:"Bearer "+piAccessToken},
+          body:JSON.stringify({paymentId})});
+        if(!r.ok) piStatus.textContent = "Server approval failed. Is the backend (server.js) running with PI_API_KEY set?";
+      },
+      onReadyForServerCompletion: async (paymentId, txid) => {
+        const r = await fetch(API_BASE+"/api/payments/complete",{method:"POST",
+          headers:{"Content-Type":"application/json",Authorization:"Bearer "+piAccessToken},
+          body:JSON.stringify({paymentId,txid})});
+        if(r.ok){ setPro(true); piStatus.innerHTML = "<span class='ok'>Payment complete. Pro batch mode unlocked. Thank you!</span>"; }
+        else { piStatus.textContent = "Completion failed on the server. Your payment id: "+paymentId; tipBtn.disabled=false; }
+      },
+      onCancel: () => { piStatus.textContent = "Payment cancelled. Nothing was charged."; tipBtn.disabled=false; },
+      onError: (err) => { piStatus.textContent = "Payment error: "+(err&&err.message||err); tipBtn.disabled=false; }
+    });
+};
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function download(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);}
+function fmtBytes(n){if(n<1024)return n+" B";if(n<1048576)return (n/1024).toFixed(1)+" KB";return (n/1048576).toFixed(2)+" MB";}
+
+/* ================= Tools ================= */
+const TOOLS = [
+ {id:"image",ic:"🖼️",name:"Image Compressor",desc:"Shrink, resize and convert photos"},
+ {id:"qr",ic:"▦",name:"QR Code Maker",desc:"Turn text or a link into a QR code"},
+ {id:"json",ic:"{ }",name:"JSON Formatter",desc:"Format, minify and validate JSON"},
+ {id:"password",ic:"🔑",name:"Password Generator",desc:"Strong random passwords, on-device"},
+ {id:"wordcount",ic:"🔤",name:"Word Counter",desc:"Words, characters, lines, reading time"},
+ {id:"csv",ic:"▤",name:"CSV to JSON",desc:"Convert a CSV table into JSON"},
+ {id:"base64",ic:"⇄",name:"Base64 Codec",desc:"Encode and decode Base64 text"},
+ {id:"timestamp",ic:"🕒",name:"Timestamp Converter",desc:"Unix time ⇄ human date"},
+];
+$("#toolGrid").innerHTML = TOOLS.map(t=>
+ `<button class="tool" data-tool="${t.id}"><span class="ic">${t.ic}</span><b>${t.name}</b><span>${t.desc}</span></button>`).join("");
+document.querySelectorAll("[data-tool]").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("section.panel").forEach(p=>p.classList.toggle("hidden",p.id!=="panel-"+b.dataset.tool));
+  $("#panel-"+b.dataset.tool).scrollIntoView({behavior:"smooth"});
+});
+const P = $("#panels");
+function panel(id,title,desc,inner){
+  const s=document.createElement("section");s.className="panel hidden";s.id="panel-"+id;
+  s.innerHTML=`<h2>${title}</h2><p class="desc">${desc}</p>${inner}`;P.appendChild(s);return s;
+}
+
+/* --- Image compressor / resize / convert (+ Pro batch) --- */
+panel("image","Image Compressor","Pick a photo, choose quality and format, download the smaller file. Processed locally with Canvas — nothing is uploaded.",`
+ <label>Photo</label><input type="file" id="imgFile" accept="image/*">
+ <div class="pro-locked-note muted" style="margin-top:10px">Batch mode (many photos at once) is a <span class="pro-tag">PRO</span> feature. Unlock it with Pi above.</div>
+ <div class="pro-only hidden"><label>Batch photos <span class="pro-tag">PRO</span></label><input type="file" id="imgFiles" accept="image/*" multiple></div>
+ <label>Quality: <span id="qVal">80</span>%</label><input type="range" id="imgQ" min="10" max="100" value="80">
+ <label>Max width (px, 0 = keep original)</label><input type="number" id="imgW" value="1600" min="0">
+ <label>Format</label><select id="imgFmt"><option value="image/jpeg">JPEG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select>
+ <div class="row"><button id="imgGo">Compress &amp; download</button></div>
+ <div class="out" id="imgOut"></div><img class="preview hidden" id="imgPrev" alt="Compressed preview">`);
+$("#imgQ").oninput=e=>$("#qVal").textContent=e.target.value;
+function processImage(file){
+  return new Promise((resolve,reject)=>{
+    const img=new Image();const url=URL.createObjectURL(file);
+    img.onload=()=>{
+      const maxW=+$("#imgW").value||0;
+      const scale=maxW&&img.width>maxW?maxW/img.width:1;
+      const c=document.createElement("canvas");
+      c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);
+      const ctx=c.getContext("2d");
+      if($("#imgFmt").value==="image/jpeg"){ctx.fillStyle="#fff";ctx.fillRect(0,0,c.width,c.height);}
+      ctx.drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);
+      c.toBlob(b=>b?resolve({blob:b,w:c.width,h:c.height}):reject(new Error("Conversion failed")),$("#imgFmt").value,(+$("#imgQ").value)/100);
+    };
+    img.onerror=()=>reject(new Error("Could not read that image"));img.src=url;
+  });
+}
+$("#imgGo").onclick=async()=>{
+  const out=$("#imgOut");const ext={"image/jpeg":"jpg","image/png":"png","image/webp":"webp"}[$("#imgFmt").value];
+  const batch=proUnlocked?[...$("#imgFiles").files]:[];
+  const files=batch.length?batch:[$("#imgFile").files[0]].filter(Boolean);
+  if(!files.length){out.innerHTML="<span class='err'>Choose a photo first.</span>";return;}
+  out.textContent="Working…";let lines=[];
+  for(const f of files){
+    try{
+      const r=await processImage(f);
+      download(r.blob,f.name.replace(/\.[^.]+$/,"")+"-pocket."+ext);
+      lines.push(`${f.name}: ${fmtBytes(f.size)} → ${fmtBytes(r.blob.size)} (${r.w}×${r.h})`);
+      if(files.length===1){const p=$("#imgPrev");p.src=URL.createObjectURL(r.blob);p.classList.remove("hidden");}
+    }catch(e){lines.push(f.name+": "+e.message);}
+  }
+  out.innerHTML="<span class='ok'>Done.</span>\n"+escapeHtml(lines.join("\n"));
+};
+
+/* --- QR --- */
+panel("qr","QR Code Maker","Type a link or any text and download a QR code image.",`
+ <label>Text or URL</label><input id="qrText" placeholder="https://example.com" value="">
+ <div class="row"><button id="qrGo">Make QR code</button><button id="qrDl" class="ghost" disabled>Download PNG</button></div>
+ <div id="qrBox"></div><div class="out" id="qrOut"></div>`);
+$("#qrGo").onclick=()=>{
+  const t=$("#qrText").value.trim(),box=$("#qrBox"),out=$("#qrOut");
+  if(!t){out.innerHTML="<span class='err'>Type something first.</span>";return;}
+  if(typeof QRCode==="undefined"){out.innerHTML="<span class='err'>QR library did not load (needs internet once). Reconnect and reload.</span>";return;}
+  box.innerHTML="";new QRCode(box,{text:t,width:256,height:256,correctLevel:QRCode.CorrectLevel.M});
+  out.innerHTML="<span class='ok'>QR code ready.</span>";$("#qrDl").disabled=false;
+};
+$("#qrDl").onclick=()=>{
+  const c=$("#qrBox canvas"),img=$("#qrBox img");
+  if(c)c.toBlob(b=>download(b,"pocket-qr.png"));
+  else if(img)fetch(img.src).then(r=>r.blob()).then(b=>download(b,"pocket-qr.png"));
+};
+
+/* --- JSON --- */
+panel("json","JSON Formatter","Paste JSON to pretty-print, minify or validate it. Errors point at the problem.",`
+ <label>JSON</label><textarea id="jsonIn" placeholder='{"hello":"world","n":42}'></textarea>
+ <div class="row"><button id="jsonFmt">Format</button><button id="jsonMin" class="ghost">Minify</button><button id="jsonCopy" class="ghost">Copy result</button></div>
+ <div class="out" id="jsonOut"></div>`);
+function jsonRun(minify){
+  const out=$("#jsonOut");
+  try{const v=JSON.parse($("#jsonIn").value);
+    out.textContent=minify?JSON.stringify(v):JSON.stringify(v,null,2);
+  }catch(e){out.innerHTML="<span class='err'>Invalid JSON: "+escapeHtml(e.message)+"</span>";}
+}
+$("#jsonFmt").onclick=()=>jsonRun(false);
+$("#jsonMin").onclick=()=>jsonRun(true);
+$("#jsonCopy").onclick=()=>navigator.clipboard&&navigator.clipboard.writeText($("#jsonOut").textContent);
+
+/* --- Password --- */
+panel("password","Password Generator","Generated with your device's secure random generator. Nothing is sent anywhere.",`
+ <label>Length: <span id="pwLenVal">16</span></label><input type="range" id="pwLen" min="8" max="40" value="16">
+ <label><input type="checkbox" id="pwSym" checked style="width:auto"> Include symbols (!@#$…)</label>
+ <div class="row"><button id="pwGo">Generate</button><button id="pwCopy" class="ghost">Copy</button></div>
+ <div class="out" id="pwOut"></div>`);
+$("#pwLen").oninput=e=>$("#pwLenVal").textContent=e.target.value;
+$("#pwGo").onclick=()=>{
+  let chars="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789";
+  if($("#pwSym").checked)chars+="!@#$%^&*()-_=+";
+  const len=+$("#pwLen").value,buf=new Uint32Array(len);crypto.getRandomValues(buf);
+  $("#pwOut").textContent=[...buf].map(n=>chars[n%chars.length]).join("");
+};
+$("#pwCopy").onclick=()=>navigator.clipboard&&navigator.clipboard.writeText($("#pwOut").textContent);
+
+/* --- Word counter --- */
+panel("wordcount","Word Counter","Counts update as you type.",`
+ <label>Text</label><textarea id="wcIn" placeholder="Paste or type your text…"></textarea>
+ <div class="out" id="wcOut"></div>`);
+$("#wcIn").oninput=e=>{
+  const t=e.target.value,words=(t.match(/\S+/g)||[]).length;
+  $("#wcOut").textContent=`Words: ${words}\nCharacters: ${t.length} (without spaces: ${t.replace(/\s/g,"").length})\nLines: ${t?t.split("\n").length:0}\nSentences: ${(t.match(/[.!?]+/g)||[]).length}\nReading time: ${Math.max(0,Math.round(words/200*60))} sec`;
+};
+
+/* --- CSV to JSON --- */
+panel("csv","CSV to JSON","First row is used as keys. Handles quoted fields with commas.",`
+ <label>CSV</label><textarea id="csvIn" placeholder="name,age&#10;Ada,36&#10;Grace,85"></textarea>
+ <div class="row"><button id="csvGo">Convert</button><button id="csvDl" class="ghost">Download JSON</button></div>
+ <div class="out" id="csvOut"></div>`);
+function parseCSV(text){
+  const rows=[];let row=[],cur="",q=false;
+  for(let i=0;i<text.length;i++){const c=text[i];
+    if(q){if(c==='"'){if(text[i+1]==='"'){cur+='"';i++;}else q=false;}else cur+=c;}
+    else if(c==='"')q=true;
+    else if(c===","){row.push(cur);cur="";}
+    else if(c==="\n"){row.push(cur);rows.push(row);row=[];cur="";}
+    else if(c!=="\r")cur+=c;}
+  if(cur!==""||row.length){row.push(cur);rows.push(row);}
+  return rows.filter(r=>r.some(v=>v.trim()!==""));
+}
+$("#csvGo").onclick=()=>{
+  const rows=parseCSV($("#csvIn").value),out=$("#csvOut");
+  if(rows.length<2){out.innerHTML="<span class='err'>Need a header row plus at least one data row.</span>";return;}
+  const head=rows[0].map(h=>h.trim());
+  const data=rows.slice(1).map(r=>Object.fromEntries(head.map((h,i)=>[h,(r[i]||"").trim()])));
+  out.textContent=JSON.stringify(data,null,2);
+};
+$("#csvDl").onclick=()=>{const t=$("#csvOut").textContent;if(t)download(new Blob([t],{type:"application/json"}),"pocket-data.json");};
+
+/* --- Base64 --- */
+panel("base64","Base64 Codec","Encode or decode text, including emoji and non-English characters.",`
+ <label>Text</label><textarea id="b64In" placeholder="Type text, or paste Base64 to decode"></textarea>
+ <div class="row"><button id="b64Enc">Encode</button><button id="b64Dec" class="ghost">Decode</button></div>
+ <div class="out" id="b64Out"></div>`);
+$("#b64Enc").onclick=()=>{try{$("#b64Out").textContent=btoa(String.fromCharCode(...new TextEncoder().encode($("#b64In").value)));}
+  catch(e){$("#b64Out").innerHTML="<span class='err'>"+escapeHtml(e.message)+"</span>";}};
+$("#b64Dec").onclick=()=>{try{const bin=atob($("#b64In").value.trim());
+  $("#b64Out").textContent=new TextDecoder().decode(Uint8Array.from(bin,c=>c.charCodeAt(0)));}
+  catch(e){$("#b64Out").innerHTML="<span class='err'>That is not valid Base64.</span>";}};
+
+/* --- Timestamp --- */
+panel("timestamp","Timestamp Converter","Convert between Unix timestamps and readable dates, in your local timezone.",`
+ <label>Unix timestamp (seconds or milliseconds)</label><input id="tsIn" inputmode="numeric" placeholder="e.g. 1767225600">
+ <div class="row"><button id="tsGo">To date</button><button id="tsNow" class="ghost">Now</button></div>
+ <label>Date &amp; time</label><input type="datetime-local" id="tsDate">
+ <div class="row"><button id="tsBack">To timestamp</button></div>
+ <div class="out" id="tsOut"></div>`);
+$("#tsGo").onclick=()=>{
+  let v=+$("#tsIn").value.trim();const out=$("#tsOut");
+  if(!v){out.innerHTML="<span class='err'>Enter a number first.</span>";return;}
+  if(v<1e12)v*=1000;const d=new Date(v);
+  out.textContent="Local: "+d.toLocaleString()+"\nUTC: "+d.toISOString();
+};
+$("#tsNow").onclick=()=>{$("#tsIn").value=Math.floor(Date.now()/1000);$("#tsGo").click();};
+$("#tsBack").onclick=()=>{
+  const v=$("#tsDate").value,out=$("#tsOut");
+  if(!v){out.innerHTML="<span class='err'>Pick a date first.</span>";return;}
+  const ms=new Date(v).getTime();
+  out.textContent="Seconds: "+Math.floor(ms/1000)+"\nMilliseconds: "+ms;
+};
+
+initPi();
+</script>
+</body>
+</html>
