@@ -1,0 +1,15 @@
+[[redirects]]
+  from = "/api/payments/approve"
+  to = "/.netlify/functions/approve"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/api/payments/complete"
+  to = "/.netlify/functions/complete"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/api/verify"
+  to = "/.netlify/functions/verify"
+  status = 200
+  force = true
